@@ -1,0 +1,101 @@
+emp_id,department,years_at_company,monthly_income,overtime,job_satisfaction,attrition
+EMP001,Finance,0,42000,Yes,1,Yes
+EMP002,IT,5,105000,No,1,Yes
+EMP003,Human Resources,0,34000,No,3,No
+EMP004,Research & Development,3,28000,No,2,No
+EMP005,Research & Development,2,71000,Yes,2,Yes
+EMP006,Research & Development,3,33000,No,3,No
+EMP007,Research & Development,5,74000,No,3,Yes
+EMP008,Sales,3,23000,No,4,No
+EMP009,Research & Development,9,48000,No,2,No
+EMP010,Operations,6,58000,No,3,No
+EMP011,Research & Development,3,56000,No,4,No
+EMP012,Sales,1,38000,No,1,No
+EMP013,Human Resources,7,35000,No,2,No
+EMP014,Research & Development,3,59000,No,3,No
+EMP015,Research & Development,6,74000,Yes,4,No
+EMP016,Sales,1,25000,Yes,2,No
+EMP017,Human Resources,4,60000,No,3,No
+EMP018,Operations,0,66000,Yes,4,No
+EMP019,IT,3,67000,No,3,No
+EMP020,Operations,3,52000,No,3,No
+EMP021,Finance,9,57000,No,2,No
+EMP022,Human Resources,8,55000,No,3,No
+EMP023,Sales,3,37000,Yes,2,No
+EMP024,Sales,7,22000,No,3,Yes
+EMP025,Finance,12,35000,Yes,4,No
+EMP026,Sales,5,64000,No,3,No
+EMP027,Finance,4,82000,No,1,Yes
+EMP028,Research & Development,6,57000,No,1,No
+EMP029,Sales,1,20000,No,1,Yes
+EMP030,Finance,2,33000,No,4,No
+EMP031,Sales,4,44000,Yes,1,Yes
+EMP032,Research & Development,4,34000,No,4,No
+EMP033,Research & Development,3,41000,Yes,2,No
+EMP034,Research & Development,3,59000,No,1,No
+EMP035,Operations,1,61000,No,4,No
+EMP036,Operations,9,30000,No,3,No
+EMP037,Operations,2,20000,No,2,No
+EMP038,Research & Development,4,90000,Yes,2,No
+EMP039,Human Resources,5,69000,Yes,1,No
+EMP040,Operations,5,23000,No,1,Yes
+EMP041,Human Resources,7,37000,No,4,No
+EMP042,Human Resources,1,27000,No,3,No
+EMP043,Operations,2,65000,Yes,2,Yes
+EMP044,Finance,4,84000,No,1,No
+EMP045,Operations,15,24000,No,3,No
+EMP046,Research & Development,1,59000,No,2,No
+EMP047,IT,6,97000,Yes,4,No
+EMP048,Finance,12,33000,Yes,4,No
+EMP049,Sales,3,31000,No,2,No
+EMP050,Research & Development,5,34000,Yes,3,No
+EMP051,Sales,8,58000,No,2,No
+EMP052,IT,5,44000,Yes,4,No
+EMP053,Human Resources,9,59000,No,3,Yes
+EMP054,Research & Development,10,33000,No,2,No
+EMP055,Sales,8,44000,No,3,No
+EMP056,Sales,2,29000,No,1,No
+EMP057,Research & Development,10,59000,Yes,4,Yes
+EMP058,Operations,9,34000,Yes,4,No
+EMP059,IT,9,58000,Yes,2,Yes
+EMP060,Operations,12,37000,No,3,No
+EMP061,IT,3,33000,Yes,4,Yes
+EMP062,Operations,3,26000,No,2,No
+EMP063,Research & Development,15,42000,No,3,No
+EMP064,IT,0,98000,No,4,No
+EMP065,Sales,4,60000,No,3,No
+EMP066,Sales,10,50000,Yes,3,No
+EMP067,Research & Development,2,81000,No,2,No
+EMP068,Sales,5,43000,No,1,Yes
+EMP069,Research & Development,5,69000,No,3,No
+EMP070,Research & Development,10,49000,No,2,No
+EMP071,Finance,1,85000,No,3,Yes
+EMP072,Sales,0,33000,No,3,No
+EMP073,Research & Development,9,52000,No,2,No
+EMP074,Sales,7,24000,No,2,No
+EMP075,Finance,4,60000,Yes,4,No
+EMP076,IT,6,101000,No,4,No
+EMP077,Finance,7,57000,No,4,No
+EMP078,Sales,9,46000,Yes,2,No
+EMP079,IT,5,110000,Yes,3,No
+EMP080,Sales,3,52000,Yes,2,Yes
+EMP081,Sales,2,44000,No,3,No
+EMP082,Sales,4,55000,No,1,No
+EMP083,Human Resources,4,44000,Yes,2,No
+EMP084,IT,5,99000,No,4,No
+EMP085,Research & Development,5,77000,Yes,3,No
+EMP086,Sales,4,26000,No,3,No
+EMP087,Human Resources,6,27000,No,1,No
+EMP088,Sales,4,31000,No,2,No
+EMP089,Research & Development,12,81000,Yes,1,Yes
+EMP090,Human Resources,15,44000,Yes,1,No
+EMP091,Sales,1,33000,Yes,1,Yes
+EMP092,Sales,6,54000,No,3,No
+EMP093,Research & Development,6,42000,No,2,No
+EMP094,Human Resources,10,58000,No,4,No
+EMP095,IT,1,110000,Yes,3,Yes
+EMP096,Finance,8,75000,No,4,No
+EMP097,Research & Development,4,92000,No,1,No
+EMP098,Research & Development,4,74000,No,4,No
+EMP099,Research & Development,7,62000,No,4,No
+EMP100,Research & Development,8,62000,Yes,2,No
